@@ -12,7 +12,7 @@
   "form": "10-K",
   "filed": "2026-10-07",
   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/",
-  "lastFiled": "2026-10-07"
+  "lastFiled": "2026-12-09"
  },
  "snapshot": {
   "eps": 20.76,
@@ -154,8 +154,8 @@
    "tag": "NetIncomeLoss",
    "basis": "FY",
    "end": "2026-08-30",
-   "form": "10-K",
-   "filed": "2026-10-07"
+   "form": "DEF 14A",
+   "filed": "2026-12-09"
   },
   "interestExpense": {
    "tag": "InterestExpense",
@@ -314,5 +314,5 @@
  "missing": [
   "grossProfit"
  ],
- "fetchedAt": "2026-10-29T04:05:32.381Z"
+ "fetchedAt": "2026-12-10T22:30:19.101Z"
 }

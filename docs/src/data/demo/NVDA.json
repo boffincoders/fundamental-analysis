@@ -6,42 +6,42 @@
  "cik": 1045810,
  "currency": "USD",
  "asOf": {
-  "periodEnd": "2026-07-26",
+  "periodEnd": "2026-10-25",
   "basis": "TTM",
-  "balanceSheetDate": "2026-07-26",
+  "balanceSheetDate": "2026-10-25",
   "form": "10-Q",
-  "filed": "2026-08-26",
-  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/",
-  "lastFiled": "2026-08-26"
+  "filed": "2026-12-09",
+  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/",
+  "lastFiled": "2026-12-09"
  },
  "snapshot": {
-  "eps": 7.91,
-  "sharesOutstanding": 24100000000,
-  "bookValuePerShare": 9.5014,
-  "revenuePerShare": 12.5714,
-  "annualDividendPerShare": 0.28,
-  "totalRevenue": 302970000000,
-  "costOfRevenue": 76729000000,
-  "grossProfit": 226241000000,
-  "operatingIncome": 197579000000,
-  "ebit": 197579000000,
-  "ebitda": 201266000000,
-  "interestExpense": 464000000,
-  "netIncome": 192880000000,
-  "taxRate": 0.1605,
-  "operatingCashFlow": 134360000000,
-  "freeCashFlow": 127006000000,
-  "totalAssets": 320272000000,
-  "totalLiabilities": 91288000000,
-  "totalEquity": 228984000000,
-  "currentAssets": 197412000000,
-  "currentLiabilities": 43019000000,
-  "totalDebt": 33366000000,
-  "longTermDebt": 32366000000,
-  "cashAndEquivalents": 22443000000,
-  "inventory": 31575000000,
-  "tradeReceivables": 63059000000,
-  "retainedEarnings": 219157000000
+  "eps": 9.31,
+  "sharesOutstanding": 24000000000,
+  "bookValuePerShare": 11.1111,
+  "revenuePerShare": 15.0753,
+  "annualDividendPerShare": 0.52,
+  "totalRevenue": 361808000000,
+  "costOfRevenue": 90739000000,
+  "grossProfit": 271069000000,
+  "operatingIncome": 239090000000,
+  "ebit": 239090000000,
+  "ebitda": 243280000000,
+  "interestExpense": 801000000,
+  "netIncome": 226257000000,
+  "taxRate": 0.1646,
+  "operatingCashFlow": 158863000000,
+  "freeCashFlow": 148723000000,
+  "totalAssets": 372188000000,
+  "totalLiabilities": 105522000000,
+  "totalEquity": 266666000000,
+  "currentAssets": 221994000000,
+  "currentLiabilities": 54361000000,
+  "totalDebt": 32371000000,
+  "longTermDebt": 32371000000,
+  "cashAndEquivalents": 29089000000,
+  "inventory": 39724000000,
+  "tradeReceivables": 81033000000,
+  "retainedEarnings": 256394000000
  },
  "annual": [
   {
@@ -140,177 +140,177 @@
   "costOfRevenue": {
    "tag": "CostOfRevenue",
    "basis": "TTM",
-   "end": "2026-07-26",
+   "end": "2026-10-25",
    "form": "10-Q",
-   "filed": "2026-08-26"
+   "filed": "2026-12-09"
   },
   "grossProfit": {
    "tag": "GrossProfit",
    "basis": "TTM",
-   "end": "2026-07-26",
+   "end": "2026-10-25",
    "form": "10-Q",
-   "filed": "2026-08-26"
+   "filed": "2026-12-09"
   },
   "operatingIncome": {
    "tag": "OperatingIncomeLoss",
    "basis": "TTM",
-   "end": "2026-07-26",
+   "end": "2026-10-25",
    "form": "10-Q",
-   "filed": "2026-08-26"
+   "filed": "2026-12-09"
   },
   "netIncome": {
    "tag": "NetIncomeLoss",
    "basis": "TTM",
-   "end": "2026-07-26",
+   "end": "2026-10-25",
    "form": "10-Q",
-   "filed": "2026-08-26"
+   "filed": "2026-12-09"
   },
   "interestExpense": {
    "tag": "InterestExpenseNonoperating",
    "basis": "TTM",
-   "end": "2026-07-26",
+   "end": "2026-10-25",
    "form": "10-Q",
-   "filed": "2026-08-26"
+   "filed": "2026-12-09"
   },
   "operatingCashFlow": {
    "tag": "NetCashProvidedByUsedInOperatingActivities",
    "basis": "TTM",
-   "end": "2026-07-26",
+   "end": "2026-10-25",
    "form": "10-Q",
-   "filed": "2026-08-26"
+   "filed": "2026-12-09"
   },
   "eps": {
    "tag": "EarningsPerShareDiluted",
    "basis": "TTM",
-   "end": "2026-07-26",
+   "end": "2026-10-25",
    "form": "10-Q",
-   "filed": "2026-08-26"
+   "filed": "2026-12-09"
   },
   "totalAssets": {
    "tag": "Assets",
    "basis": "instant",
-   "end": "2026-07-26",
+   "end": "2026-10-25",
    "form": "10-Q",
-   "filed": "2026-08-26"
+   "filed": "2026-12-09"
   },
   "totalLiabilities": {
    "tag": "Liabilities",
    "basis": "instant",
-   "end": "2026-07-26",
+   "end": "2026-10-25",
    "form": "10-Q",
-   "filed": "2026-08-26"
+   "filed": "2026-12-09"
   },
   "totalEquity": {
    "tag": "StockholdersEquity",
    "basis": "instant",
-   "end": "2026-07-26",
+   "end": "2026-10-25",
    "form": "10-Q",
-   "filed": "2026-08-26"
+   "filed": "2026-12-09"
   },
   "currentAssets": {
    "tag": "AssetsCurrent",
    "basis": "instant",
-   "end": "2026-07-26",
+   "end": "2026-10-25",
    "form": "10-Q",
-   "filed": "2026-08-26"
+   "filed": "2026-12-09"
   },
   "currentLiabilities": {
    "tag": "LiabilitiesCurrent",
    "basis": "instant",
-   "end": "2026-07-26",
+   "end": "2026-10-25",
    "form": "10-Q",
-   "filed": "2026-08-26"
+   "filed": "2026-12-09"
   },
   "cashAndEquivalents": {
    "tag": "CashAndCashEquivalentsAtCarryingValue",
    "basis": "instant",
-   "end": "2026-07-26",
+   "end": "2026-10-25",
    "form": "10-Q",
-   "filed": "2026-08-26"
+   "filed": "2026-12-09"
   },
   "longTermDebt": {
    "tag": "LongTermDebtNoncurrent",
    "basis": "instant",
-   "end": "2026-07-26",
+   "end": "2026-10-25",
    "form": "10-Q",
-   "filed": "2026-08-26"
+   "filed": "2026-12-09"
   },
   "inventory": {
    "tag": "InventoryNet",
    "basis": "instant",
-   "end": "2026-07-26",
+   "end": "2026-10-25",
    "form": "10-Q",
-   "filed": "2026-08-26"
+   "filed": "2026-12-09"
   },
   "tradeReceivables": {
    "tag": "AccountsReceivableNetCurrent",
    "basis": "instant",
-   "end": "2026-07-26",
+   "end": "2026-10-25",
    "form": "10-Q",
-   "filed": "2026-08-26"
+   "filed": "2026-12-09"
   },
   "retainedEarnings": {
    "tag": "RetainedEarningsAccumulatedDeficit",
    "basis": "instant",
-   "end": "2026-07-26",
+   "end": "2026-10-25",
    "form": "10-Q",
-   "filed": "2026-08-26"
+   "filed": "2026-12-09"
   },
   "ebit": {
    "tag": "OperatingIncomeLoss",
    "basis": "TTM",
-   "end": "2026-07-26",
+   "end": "2026-10-25",
    "form": "10-Q",
-   "filed": "2026-08-26"
+   "filed": "2026-12-09"
   },
   "sharesOutstanding": {
    "tag": "dei:EntityCommonStockSharesOutstanding",
    "basis": "instant",
-   "end": "2026-08-21",
+   "end": "2026-12-07",
    "form": "10-Q",
-   "filed": "2026-08-26"
+   "filed": "2026-12-09"
   },
   "totalRevenue": {
    "tag": "Revenues",
    "basis": "TTM",
-   "end": "2026-07-26",
+   "end": "2026-10-25",
    "form": "10-Q",
-   "filed": "2026-08-26"
+   "filed": "2026-12-09"
   },
   "annualDividendPerShare": {
    "tag": "CommonStockDividendsPerShareDeclared",
    "basis": "TTM",
-   "end": "2026-07-26",
+   "end": "2026-10-25",
    "form": "10-Q",
-   "filed": "2026-08-26"
+   "filed": "2026-12-09"
   },
   "ebitda": {
    "tag": "EBIT + DepreciationDepletionAndAmortization",
    "basis": "TTM",
-   "end": "2026-07-26",
+   "end": "2026-10-25",
    "form": "10-Q",
-   "filed": "2026-08-26"
+   "filed": "2026-12-09"
   },
   "freeCashFlow": {
    "tag": "operating cash flow − PaymentsToAcquireProductiveAssets",
    "basis": "TTM",
-   "end": "2026-07-26",
+   "end": "2026-10-25",
    "form": "10-Q",
-   "filed": "2026-08-26"
+   "filed": "2026-12-09"
   },
   "taxRate": {
    "tag": "IncomeTaxExpenseBenefit ÷ pre-tax income",
    "basis": "TTM",
-   "end": "2026-07-26",
+   "end": "2026-10-25",
    "form": "10-Q",
-   "filed": "2026-08-26"
+   "filed": "2026-12-09"
   },
   "totalDebt": {
    "tag": "long-term debt + DebtCurrent",
    "basis": "instant",
-   "end": "2026-07-26",
+   "end": "2026-10-25",
    "form": "10-Q",
-   "filed": "2026-08-26"
+   "filed": "2026-12-09"
   },
   "bookValuePerShare": {
    "tag": "equity ÷ shares outstanding"
@@ -320,5 +320,5 @@
   }
  },
  "missing": [],
- "fetchedAt": "2026-10-29T04:05:32.147Z"
+ "fetchedAt": "2026-12-10T22:30:15.580Z"
 }
