@@ -52,8 +52,8 @@
   "ticker": "AVGO",
   "name": "Broadcom",
   "sector": "Semiconductors",
-  "periodEnd": "2026-08-02",
-  "filed": "2026-09-10"
+  "periodEnd": "2026-11-01",
+  "filed": "2026-12-16"
  },
  {
   "ticker": "LLY",
@@ -101,8 +101,8 @@
   "ticker": "COST",
   "name": "Costco",
   "sector": "Consumer staples",
-  "periodEnd": "2026-08-30",
-  "filed": "2026-10-07"
+  "periodEnd": "2026-11-22",
+  "filed": "2026-12-16"
  },
  {
   "ticker": "HD",
